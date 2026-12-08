@@ -1,0 +1,10 @@
+/data/
+/models/
+/runs/
+/qwen_deps/
+/.idea/
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
